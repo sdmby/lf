@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品展廊 - 墨韵轩书法工作室</title>
+  <meta name="description" content="欣赏墨韵轩师生精选书法作品，感受笔墨艺术之美">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">墨</span>
+        <span class="logo-text">墨韵轩</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">首页</a></li>
+        <li><a href="about.html" class="nav-link">关于我们</a></li>
+        <li><a href="courses.html" class="nav-link">课程体系</a></li>
+        <li><a href="gallery.html" class="nav-link active">作品展廊</a></li>
+        <li><a href="contact.html" class="nav-link">联系预约</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 页面头部 -->
+  <section class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container">
+      <h1>作品展廊</h1>
+      <p>笔墨丹青，尽显风华，欣赏师生精选佳作</p>
+    </div>
+  </section>
+
+  <!-- 作品筛选 -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="filter-bar" id="galleryFilter">
+        <button class="filter-btn active" data-filter="all">全部作品</button>
+        <button class="filter-btn" data-filter="kaishu">楷书</button>
+        <button class="filter-btn" data-filter="xingshu">行书</button>
+        <button class="filter-btn" data-filter="caoshu">草书</button>
+        <button class="filter-btn" data-filter="zhuanshu">篆书</button>
+      </div>
+
+      <!-- 作品网格 -->
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-category="kaishu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=400&width=300" alt="楷书作品-静夜思">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">128</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《静夜思》</h3>
+            <p>楷书 · 陈墨老师</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="xingshu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=500&width=300" alt="行书作品-兰亭序">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">256</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《兰亭序》节选</h3>
+            <p>行书 · 王子轩老师</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="caoshu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=450&width=300" alt="草书作品-将进酒">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="3">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">189</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《将进酒》</h3>
+            <p>草书 · 陈墨老师</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="zhuanshu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=350&width=300" alt="篆书作品-道德经">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="3">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="4">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">95</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《道德经》节选</h3>
+            <p>篆书 · 林雅芳老师</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="kaishu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=420&width=300" alt="楷书作品-心经">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="4">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">312</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《心经》</h3>
+            <p>楷书 · 学员作品</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="xingshu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=380&width=300" alt="行书作品-春晓">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="6">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">167</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《春晓》</h3>
+            <p>行书 · 赵静怡老师</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="kaishu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=460&width=300" alt="楷书作品-出师表">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="6">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="7">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">245</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《出师表》节选</h3>
+            <p>楷书 · 陈墨老师</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="caoshu">
+          <div class="gallery-image">
+            <img src="public/placeholder.svg?height=400&width=300" alt="草书作品-水调歌头">
+            <div class="gallery-overlay">
+              <button class="gallery-zoom" data-index="7">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"/>
+                  <path d="M21 21l-4.35-4.35"/>
+                  <path d="M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+              <button class="gallery-like" data-id="8">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                </svg>
+                <span class="like-count">198</span>
+              </button>
+            </div>
+          </div>
+          <div class="gallery-info">
+            <h3>《水调歌头》</h3>
+            <p>草书 · 王子轩老师</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 灯箱 -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+    <div class="lightbox-content">
+      <img src="public/placeholder.svg" alt="作品大图" id="lightboxImage">
+      <div class="lightbox-info" id="lightboxInfo"></div>
+    </div>
+    <button class="lightbox-nav next" id="lightboxNext">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">墨</span>
+            <span class="logo-text">墨韵轩</span>
+          </a>
+          <p>传承书法艺术，弘扬中华文化。墨韵轩致力于为每一位热爱书法的朋友提供专业、系统的学习平台。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="courses.html">课程体系</a></li>
+            <li><a href="gallery.html">作品展廊</a></li>
+            <li><a href="contact.html">联系预约</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>联系方式</h4>
+          <ul>
+            <li>地址：北京市朝阳区文化艺术中心3层</li>
+            <li>电话：010-8888-6666</li>
+            <li>邮箱：info@moyunxuan.com</li>
+            <li>营业时间：周二至周日 9:00-21:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 墨韵轩书法工作室 版权所有</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

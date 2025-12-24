@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>课程体系 - 墨韵轩书法工作室</title>
+  <meta name="description" content="墨韵轩提供楷书、行书、草书、篆书等专业书法课程，满足不同学员需求">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">墨</span>
+        <span class="logo-text">墨韵轩</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">首页</a></li>
+        <li><a href="about.html" class="nav-link">关于我们</a></li>
+        <li><a href="courses.html" class="nav-link active">课程体系</a></li>
+        <li><a href="gallery.html" class="nav-link">作品展廊</a></li>
+        <li><a href="contact.html" class="nav-link">联系预约</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 页面头部 -->
+  <section class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container">
+      <h1>课程体系</h1>
+      <p>系统化教学，从入门到精通，找到适合您的书法之路</p>
+    </div>
+  </section>
+
+  <!-- 课程筛选 -->
+  <section class="courses-section">
+    <div class="container">
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">全部课程</button>
+        <button class="filter-btn" data-filter="beginner">入门课程</button>
+        <button class="filter-btn" data-filter="intermediate">进阶课程</button>
+        <button class="filter-btn" data-filter="advanced">高级课程</button>
+        <button class="filter-btn" data-filter="kids">少儿课程</button>
+      </div>
+
+      <div class="courses-list" id="coursesList">
+        <!-- 楷书基础班 -->
+        <div class="course-detail-card" data-category="beginner">
+          <div class="course-detail-image">
+            <img src="public/placeholder.svg?height=280&width=400" alt="楷书基础班">
+            <span class="course-level beginner">入门</span>
+          </div>
+          <div class="course-detail-content">
+            <div class="course-header">
+              <h3>楷书基础班</h3>
+              <span class="course-price">¥2,800</span>
+            </div>
+            <p class="course-desc">从执笔姿势、基本笔画开始，系统学习楷书结构规律。适合零基础学员，通过欧阳询《九成宫醴泉铭》等经典碑帖入门。</p>
+            <div class="course-details">
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>16课时 · 每次2小时</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+                <span>小班授课 · 最多8人</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                  <line x1="16" y1="2" x2="16" y2="6"/>
+                  <line x1="8" y1="2" x2="8" y2="6"/>
+                  <line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+                <span>周末班 / 工作日晚班</span>
+              </div>
+            </div>
+            <div class="course-actions">
+              <a href="contact.html" class="btn btn-primary">立即报名</a>
+              <button class="btn btn-outline course-info-btn" data-course="kaishu-basic">了解详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 行书进阶班 -->
+        <div class="course-detail-card" data-category="intermediate">
+          <div class="course-detail-image">
+            <img src="public/placeholder.svg?height=280&width=400" alt="行书进阶班">
+            <span class="course-level intermediate">进阶</span>
+          </div>
+          <div class="course-detail-content">
+            <div class="course-header">
+              <h3>行书进阶班</h3>
+              <span class="course-price">¥3,600</span>
+            </div>
+            <p class="course-desc">在楷书基础上学习行书技法，体会行云流水之美。以王羲之《兰亭序》为范本，学习行书的连贯与气韵。</p>
+            <div class="course-details">
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>20课时 · 每次2小时</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+                <span>小班授课 · 最多6人</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22,4 12,14.01 9,11.01"/>
+                </svg>
+                <span>需有楷书基础</span>
+              </div>
+            </div>
+            <div class="course-actions">
+              <a href="contact.html" class="btn btn-primary">立即报名</a>
+              <button class="btn btn-outline course-info-btn" data-course="xingshu-intermediate">了解详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 草书研习班 -->
+        <div class="course-detail-card" data-category="advanced">
+          <div class="course-detail-image">
+            <img src="public/placeholder.svg?height=280&width=400" alt="草书研习班">
+            <span class="course-level advanced">高级</span>
+          </div>
+          <div class="course-detail-content">
+            <div class="course-header">
+              <h3>草书研习班</h3>
+              <span class="course-price">¥4,800</span>
+            </div>
+            <p class="course-desc">探索草书艺术的自由与奔放，学习张旭、怀素的狂草神韵。培养书法创作的个性表达与艺术境界。</p>
+            <div class="course-details">
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>24课时 · 每次2.5小时</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+                <span>精品小班 · 最多4人</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22,4 12,14.01 9,11.01"/>
+                </svg>
+                <span>需有行书基础</span>
+              </div>
+            </div>
+            <div class="course-actions">
+              <a href="contact.html" class="btn btn-primary">立即报名</a>
+              <button class="btn btn-outline course-info-btn" data-course="caoshu-advanced">了解详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 篆书艺术班 -->
+        <div class="course-detail-card" data-category="intermediate">
+          <div class="course-detail-image">
+            <img src="public/placeholder.svg?height=280&width=400" alt="篆书艺术班">
+            <span class="course-level intermediate">进阶</span>
+          </div>
+          <div class="course-detail-content">
+            <div class="course-header">
+              <h3>篆书艺术班</h3>
+              <span class="course-price">¥3,200</span>
+            </div>
+            <p class="course-desc">学习古老的篆书艺术，感受文字起源的魅力。包含大篆、小篆的书写技法，以及印章篆刻入门。</p>
+            <div class="course-details">
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>18课时 · 每次2小时</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+                <span>小班授课 · 最多6人</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <span>含篆刻材料包</span>
+              </div>
+            </div>
+            <div class="course-actions">
+              <a href="contact.html" class="btn btn-primary">立即报名</a>
+              <button class="btn btn-outline course-info-btn" data-course="zhuanshu">了解详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 少儿启蒙班 -->
+        <div class="course-detail-card" data-category="kids">
+          <div class="course-detail-image">
+            <img src="public/placeholder.svg?height=280&width=400" alt="少儿启蒙班">
+            <span class="course-level kids">少儿</span>
+          </div>
+          <div class="course-detail-content">
+            <div class="course-header">
+              <h3>少儿启蒙班</h3>
+              <span class="course-price">¥2,200</span>
+            </div>
+            <p class="course-desc">专为5-12岁儿童设计，以趣味教学激发孩子对书法的兴趣。培养专注力、耐心和审美能力。</p>
+            <div class="course-details">
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>12课时 · 每次1.5小时</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+                <span>小班授课 · 最多6人</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.5 10c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/>
+                  <path d="M20.5 10H19V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                  <path d="M9.5 14c.83 0 1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5S8 21.33 8 20.5v-5c0-.83.67-1.5 1.5-1.5z"/>
+                  <path d="M3.5 14H5v1.5c0 .83-.67 1.5-1.5 1.5S2 16.33 2 15.5 2.67 14 3.5 14z"/>
+                  <path d="M14 14.5c0-.83.67-1.5 1.5-1.5h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5c-.83 0-1.5-.67-1.5-1.5z"/>
+                  <path d="M15.5 19H14v1.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/>
+                  <path d="M10 9.5C10 8.67 9.33 8 8.5 8h-5C2.67 8 2 8.67 2 9.5S2.67 11 3.5 11h5c.83 0 1.5-.67 1.5-1.5z"/>
+                  <path d="M8.5 5H10V3.5C10 2.67 9.33 2 8.5 2S7 2.67 7 3.5 7.67 5 8.5 5z"/>
+                </svg>
+                <span>趣味互动教学</span>
+              </div>
+            </div>
+            <div class="course-actions">
+              <a href="contact.html" class="btn btn-primary">立即报名</a>
+              <button class="btn btn-outline course-info-btn" data-course="kids-beginner">了解详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 硬笔书法班 -->
+        <div class="course-detail-card" data-category="beginner">
+          <div class="course-detail-image">
+            <img src="public/placeholder.svg?height=280&width=400" alt="硬笔书法班">
+            <span class="course-level beginner">入门</span>
+          </div>
+          <div class="course-detail-content">
+            <div class="course-header">
+              <h3>硬笔书法班</h3>
+              <span class="course-price">¥1,800</span>
+            </div>
+            <p class="course-desc">提升日常书写美感，掌握硬笔书法技巧。适合希望改善字迹、提高书写速度的学员。</p>
+            <div class="course-details">
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>12课时 · 每次1.5小时</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+                <span>小班授课 · 最多10人</span>
+              </div>
+              <div class="detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 20h9"/>
+                  <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+                <span>实用性强</span>
+              </div>
+            </div>
+            <div class="course-actions">
+              <a href="contact.html" class="btn btn-primary">立即报名</a>
+              <button class="btn btn-outline course-info-btn" data-course="hardpen">了解详情</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程详情模态框 -->
+  <div class="modal" id="courseModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- 动态内容将在此处加载 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">墨</span>
+            <span class="logo-text">墨韵轩</span>
+          </a>
+          <p>传承书法艺术，弘扬中华文化。墨韵轩致力于为每一位热爱书法的朋友提供专业、系统的学习平台。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="courses.html">课程体系</a></li>
+            <li><a href="gallery.html">作品展廊</a></li>
+            <li><a href="contact.html">联系预约</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>联系方式</h4>
+          <ul>
+            <li>地址：北京市朝阳区文化艺术中心3层</li>
+            <li>电话：010-8888-6666</li>
+            <li>邮箱：info@moyunxuan.com</li>
+            <li>营业时间：周二至周日 9:00-21:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 墨韵轩书法工作室 版权所有</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

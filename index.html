@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>墨韵轩书法工作室 - 传承千年文化，书写当代风华</title>
+  <meta name="description" content="墨韵轩书法工作室，专注书法艺术教学与传承，提供楷书、行书、草书、篆书等专业课程">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">墨</span>
+        <span class="logo-text">墨韵轩</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link active">首页</a></li>
+        <li><a href="about.html" class="nav-link">关于我们</a></li>
+        <li><a href="courses.html" class="nav-link">课程体系</a></li>
+        <li><a href="gallery.html" class="nav-link">作品展廊</a></li>
+        <li><a href="contact.html" class="nav-link">联系预约</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 英雄区域 -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="poem-carousel" id="poemCarousel">
+        <div class="poem-slide active">
+          <p class="poem-line">笔落惊风雨</p>
+          <p class="poem-line">诗成泣鬼神</p>
+          <span class="poem-author">—— 杜甫</span>
+        </div>
+        <div class="poem-slide">
+          <p class="poem-line">飘若浮云</p>
+          <p class="poem-line">矫若惊龙</p>
+          <span class="poem-author">—— 王羲之</span>
+        </div>
+        <div class="poem-slide">
+          <p class="poem-line">入木三分</p>
+          <p class="poem-line">力透纸背</p>
+          <span class="poem-author">—— 古语</span>
+        </div>
+      </div>
+      <h1 class="hero-title">墨韵轩书法工作室</h1>
+      <p class="hero-subtitle">传承千年文化 · 书写当代风华</p>
+      <div class="hero-buttons">
+        <a href="courses.html" class="btn btn-primary">探索课程</a>
+        <a href="contact.html" class="btn btn-outline">预约体验</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>向下滚动</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- 特色介绍 -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="title-decoration">❖</span>
+        工作室特色
+        <span class="title-decoration">❖</span>
+      </h2>
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h3>名师授课</h3>
+          <p>十余位书法名家亲临指导，传授正统书法技艺与文化内涵</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/>
+            </svg>
+          </div>
+          <h3>因材施教</h3>
+          <p>根据学员基础与兴趣定制个性化学习方案，循序渐进</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"/>
+            </svg>
+          </div>
+          <h3>文化沉浸</h3>
+          <p>古典雅致的学习环境，定期举办文化沙龙与名家交流</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5"/>
+            </svg>
+          </div>
+          <h3>权威认证</h3>
+          <p>提供中国书法家协会等级考试培训与认证服务</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据统计 -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-unit">年</span>
+          <p class="stat-label">教学经验</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="3000">0</span>
+          <span class="stat-unit">+</span>
+          <p class="stat-label">培养学员</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-unit">位</span>
+          <p class="stat-label">专业导师</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span>
+          <span class="stat-unit">%</span>
+          <p class="stat-label">好评率</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程预览 -->
+  <section class="courses-preview">
+    <div class="container">
+      <h2 class="section-title">
+        <span class="title-decoration">❖</span>
+        精品课程
+        <span class="title-decoration">❖</span>
+      </h2>
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-image">
+            <img src="public/placeholder.svg?height=300&width=400" alt="楷书课程">
+            <span class="course-badge">热门</span>
+          </div>
+          <div class="course-content">
+            <h3>楷书基础班</h3>
+            <p>从笔画入门，掌握楷书结构规律，适合零基础学员</p>
+            <div class="course-meta">
+              <span>16课时</span>
+              <span>小班授课</span>
+            </div>
+            <a href="courses.html" class="btn btn-small">了解详情</a>
+          </div>
+        </div>
+        <div class="course-card">
+          <div class="course-image">
+            <img src="public/placeholder.svg?height=300&width=400" alt="行书课程">
+            <span class="course-badge">推荐</span>
+          </div>
+          <div class="course-content">
+            <h3>行书进阶班</h3>
+            <p>在楷书基础上学习行书技法，体会行云流水之美</p>
+            <div class="course-meta">
+              <span>20课时</span>
+              <span>小班授课</span>
+            </div>
+            <a href="courses.html" class="btn btn-small">了解详情</a>
+          </div>
+        </div>
+        <div class="course-card">
+          <div class="course-image">
+            <img src="public/placeholder.svg?height=300&width=400" alt="草书课程">
+          </div>
+          <div class="course-content">
+            <h3>草书研习班</h3>
+            <p>探索草书艺术的自由与奔放，适合有一定基础学员</p>
+            <div class="course-meta">
+              <span>24课时</span>
+              <span>精品小班</span>
+            </div>
+            <a href="courses.html" class="btn btn-small">了解详情</a>
+          </div>
+        </div>
+      </div>
+      <div class="section-footer">
+        <a href="courses.html" class="btn btn-primary">查看全部课程</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学员评价 -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 class="section-title light">
+        <span class="title-decoration">❖</span>
+        学员心声
+        <span class="title-decoration">❖</span>
+      </h2>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonial-track">
+          <div class="testimonial-card active">
+            <div class="testimonial-content">
+              <p>"在墨韵轩学习两年，从完全不会到现在能独立创作作品，感谢老师们的悉心指导。这里不仅教书法，更让我领悟到传统文化的魅力。"</p>
+            </div>
+            <div class="testimonial-author">
+              <img src="/placeholder.svg?height=60&width=60" alt="学员">
+              <div>
+                <h4>王晓琳</h4>
+                <span>行书班学员 · 学习2年</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"作为一名设计师，学习书法让我的审美和创作都有了质的提升。墨韵轩的教学非常系统，环境也很雅致，每次来都是一种享受。"</p>
+            </div>
+            <div class="testimonial-author">
+              <img src="/placeholder.svg?height=60&width=60" alt="学员">
+              <div>
+                <h4>李明远</h4>
+                <span>楷书班学员 · 学习1年</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"给孩子报名了少儿班，没想到自己也被吸引了，现在母女一起学习。老师很有耐心，教学方法也很适合孩子，强烈推荐！"</p>
+            </div>
+            <div class="testimonial-author">
+              <img src="/placeholder.svg?height=60&width=60" alt="学员">
+              <div>
+                <h4>张美华</h4>
+                <span>亲子班学员 · 学习半年</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="control-btn prev" id="prevTestimonial" aria-label="上一条">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 19l-7-7 7-7"/>
+            </svg>
+          </button>
+          <div class="testimonial-dots" id="testimonialDots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="control-btn next" id="nextTestimonial" aria-label="下一条">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">墨</span>
+            <span class="logo-text">墨韵轩</span>
+          </a>
+          <p>传承书法艺术，弘扬中华文化。墨韵轩致力于为每一位热爱书法的朋友提供专业、系统的学习平台。</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="courses.html">课程体系</a></li>
+            <li><a href="gallery.html">作品展廊</a></li>
+            <li><a href="contact.html">联系预约</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>联系方式</h4>
+          <ul>
+            <li>地址：北京市朝阳区文化艺术中心3层</li>
+            <li>电话：010-8888-6666</li>
+            <li>邮箱：info@moyunxuan.com</li>
+            <li>营业时间：周二至周日 9:00-21:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 墨韵轩书法工作室 版权所有</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部按钮 -->
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
